@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考图生成样条线发片"
+  short_description: "根据参考图在 Blender 构建可编辑发片，修复黏连、露底和塑料感"
+  default_prompt: "使用 $blender-hair-cards 根据参考图为角色制作可编辑的样条线发片，并检查多角度效果。"
